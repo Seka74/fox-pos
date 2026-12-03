@@ -1,9 +1,9 @@
 {
   "product": "FOX-POS",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "mandatory": false,
   "releaseDate": "2026-12-03",
   "pageUrl": "https://seka74.github.io/fox-pos/",
-  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.7.0/FOX_POS_Setup_v3.7.0.exe",
-  "notes": "تحديث مهم: إضافة خانة «المحذوف» وصلاحيات صاحب المحل لحذف أي حركة وتصفير السيستم من الأول + إصلاح تكرار (ص/م) في التوقيتات + مزامنة شاشة العميل لايف."
+  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.8.0/FOX_POS_Setup_v3.8.0.exe",
+  "notes": "تحديث ضخم: تحكم ثنائي الاتجاه من موبايل المدير (FOX Live v2 تلقائي LAN/سحابي + دعم تعدد السيستمات + صلاحيات الفريق) + إصلاح سكانر الموبايل وجدار الحماية + تصفير شامل 100% للسيستم في المحذوف!"
 }
