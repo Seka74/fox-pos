@@ -1,9 +1,9 @@
 {
   "product": "FOX-POS",
-  "version": "3.8.0",
+  "version": "3.9.0",
   "mandatory": false,
-  "releaseDate": "2026-12-03",
+  "releaseDate": "2026-12-04",
   "pageUrl": "https://seka74.github.io/fox-pos/",
-  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.8.0/FOX_POS_Setup_v3.8.0.exe",
-  "notes": "تحديث ضخم: تحكم ثنائي الاتجاه من موبايل المدير (FOX Live v2 تلقائي LAN/سحابي + دعم تعدد السيستمات + صلاحيات الفريق) + إصلاح سكانر الموبايل وجدار الحماية + تصفير شامل 100% للسيستم في المحذوف!"
+  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.9.0/FOX_POS_Setup_v3.9.0.exe",
+  "notes": "تحديث FOX Live v3 الشامل: سيريالات إضافات مستقلة بمدة مرنة (ADD-...) تعمل من الإعدادات أو الإضافات + تحكم كامل من الموبايل (إصدار فواتير بيع، إضافة/تعديل/حذف أصناف، فتح وتقفيل ورديات، إيداع وسحب خزنة، إضافة عملاء، مصروفات) مع تسميع لحظي ثنائي الاتجاه!"
 }
