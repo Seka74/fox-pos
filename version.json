@@ -1,9 +1,9 @@
 {
   "product": "FOX-POS",
-  "version": "3.11.0",
+  "version": "3.12.0",
   "mandatory": false,
   "releaseDate": "2026-12-04",
   "pageUrl": "https://seka74.github.io/fox-pos/",
-  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.11.0/FOX_POS_Setup_v3.11.0.exe",
-  "notes": "تحديث FOX Live v3 فائق السرعة (FIFO Queue): تنفيذ فوري في 1.8 ثانية بدون ضياع أي أمر حتى مع الضغط + إضافة موردين من الموبايل + توحيد الرقم السري + استقرار كامل للتراخيص مدى الحياة!"
+  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.12.0/FOX_POS_Setup_v3.12.0.exe",
+  "notes": "تحديث استقرار وأداء FOX Live v3 تحت الضغط: IPv4-first DNS لمنع أي تأخير في الاتصال + Timeout صارم + تحديث تلقائي فوري لشاشة الكمبيوتر مع إشعار أخضر لحظي عند تنفيذ أي أمر من الموبايل!"
 }
