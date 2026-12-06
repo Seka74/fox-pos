@@ -1,9 +1,7 @@
 {
-  "product": "FOX-POS",
-  "version": "3.13.0",
-  "mandatory": false,
-  "releaseDate": "2026-12-04",
+  "version": "3.14.0",
+  "mandatory": true,
   "pageUrl": "https://seka74.github.io/fox-pos/",
-  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/download/v3.13.0/FOX_POS_Setup_v3.13.0.exe",
-  "notes": "تحديث الأداء الخارق (6000x أسرع): إلغاء استدعاءات reg.exe المتكررة من الـ Event Loop بذاكرة كاش فورية (6ms لـ 100 طلب!) — منع أي تهنيج أو بطء نهائياً مع تنفيذ لحظي لأوامر FOX Live v3 حتى تحت أعلى ضغط!"
+  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/latest/download/FOX_POS_Setup_v3.14.0.exe",
+  "notes": "تحديث إجباري شامل (FOX Core Pro):\n• 🚀 شاشة التحديث الإجباري الاحترافية (تعمل أونلاين فقط ولا توقف العمل أوفلاين أبداً + نسخة احتياطية تلقائية قبل التحديث)\n• ⚡ توفير 80%+ من استهلاك سحابة FOX Live (Adaptive Polling) لاستيعاب أضعاف الضغط\n• 💻 وضع الأجهزة الضعيفة التلقائي (Lite Mode) + توافق كامل مع شاشات 1024×768 حتى 4K\n• 🌍 اختيار العملة الدولية (ج.م / ر.س / د.إ / د.ك / د.أ / د.ع / د.ل / $) + ضريبة VAT + QR الفاتورة السعودية (ZATCA Phase 1)\n• 🩺 زر تصدير تقرير فحص الأعطال (Diagnostics) للدعم الفني بضغطة واحدة"
 }
