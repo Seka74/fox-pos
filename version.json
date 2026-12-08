@@ -1,7 +1,7 @@
 {
-  "version": "3.15.0",
-  "mandatory": true,
+  "version": "3.16.0",
+  "mandatory": false,
   "pageUrl": "https://seka74.github.io/fox-pos/",
-  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/latest/download/FOX_POS_Setup_v3.15.0.exe",
-  "notes": "تحديث إجباري جديد (FOX Next-Gen & Country Editions):\n• 📱 إصلاح سكانر الباركود من الموبايل بـ HTTPS رسمي مباشر (https://seka74.github.io/fox-live/scanner.html) بدون أي تحذيرات كاميرا!\n• ✨ إعادة تنسيق صفحة الذكاء والأمان (Next-Gen) بالكامل بشكل متناسق بدون أي تداخل + إزالة شاشة العميل والمنيو الرقمي\n• 🌍 تهيئة سريعة لنسخة كل دولة بضغطة واحدة (مصر، السعودية ZATCA 15%، الإمارات 5%، الكويت 0%، العراق، الأردن، ليبيا، عالمي $)"
+  "downloadUrl": "https://github.com/Seka74/fox-pos/releases/latest/download/FOX_POS_Setup_v3.16.0.exe",
+  "notes": "تحديث FOX POS v3.16.0: واجهة احترافية محدثة، خطوط Plus Jakarta Sans و Readex Pro، ورديات تلقائية مستمرة، وسكانر الموبايل بالكتابة المباشرة."
 }
